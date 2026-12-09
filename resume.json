@@ -11,7 +11,7 @@
     ]
   },
   "career_objective": "Aspiring Computer Science student eager to acquire hands-on experience in data analysis, machine learning, and artificial intelligence. Actively seeking an internship to enhance my skills, contribute to cutting-edge projects, and establish a successful career as a skilled and influential Data and AI Engineer.",
-  "career_objective1":"Aspiring Data Scientist & AI Engineer",
+  "career_objective1":"Member Technical Staff At ZOHO",
   "education": [
     {
       "institution": "SASTRA Deemed University",
@@ -36,7 +36,7 @@
     "Data Science and Data Visualization",
     "Machine Learning",
     "Artificial Intelligence",
-    "Web Development"
+    "Postgresql"
   ],
   "professional_experience": [
     {
@@ -52,11 +52,21 @@
     {
       "title": "Technical Traniee",
       "company": "Zoho",
-      "duration": "12/2025 - Present",
+      "duration": "12/2025 - 05/2026",
       "location": "Chennai, Tamil Nadu",
       "responsibilities": [
         "Exploring PostgreSQL database internals and extensibility features through hands-on development of C-based extensions",
         "Implementing a custom memory allocator in C to study low-level memory management, alignment, and concurrency concepts"
+      ]
+    },
+    {
+      "title": "Member Technical Staff",
+      "company": "Zoho",
+      "duration": "05/2026 - Present",
+      "location": "Chennai, Tamil Nadu",
+      "responsibilities": [
+        "Working on Database internals to make postgresql faster for huge data reads and writes",
+        "Adding tests as database testing for may testcases and scenarios"
       ]
     }
   ],
@@ -64,9 +74,11 @@
     "technical_skills": {
       "programming_languages": [
         "Python",
-        "Java",
         "C++",
         "C"
+      ],
+      "database":[
+        "postgresql"
       ],
       "data_Structures":[
         "Python"
